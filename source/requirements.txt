@@ -1,0 +1,25 @@
+# LAN Drop & Sync Pro - Python 依赖
+# 使用宽泛的版本范围以确保兼容性
+
+# Web 框架
+fastapi>=0.100.0
+uvicorn[standard]>=0.20.0
+python-multipart>=0.0.6
+
+# GUI 框架
+PyQt6>=6.5.0
+
+# 二维码生成
+qrcode>=7.4
+Pillow>=9.0.0
+
+# 异步文件操作
+aiofiles>=23.0.0
+
+# 开发和测试依赖
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+httpx>=0.24.0
+
+# 打包工具
+pyinstaller>=6.0.0
