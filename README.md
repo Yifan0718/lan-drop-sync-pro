@@ -17,9 +17,9 @@
 
 ### 方式一：EXE 版本（推荐 Windows 用户）
 
-```
-双击 exe/LANDropSyncPro.exe 即可运行
-```
+📥 **下载地址**: https://github.com/Yifan0718/lan-drop-sync-pro/releases/tag/v1.0.0
+
+> 由于 EXE 文件较大（约 112MB），请从上方 GitHub Release 页面下载最新版本。
 
 ### 方式二：源码版本（所有平台）
 
