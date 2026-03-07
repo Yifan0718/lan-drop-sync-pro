@@ -277,4 +277,4 @@ MIT License
 
 ## 问题反馈
 
-如有问题或建议，请提交 Issue。
+如有问题或建议，请提交 Issue（或直接联系liuyifan111111@gmail.com）。
