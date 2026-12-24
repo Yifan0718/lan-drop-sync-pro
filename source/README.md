@@ -4,7 +4,7 @@
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-brightgreen.svg)
-[![License: NC-MIT 1.1](https://img.shields.io/badge/license-NC--MIT%201.1-green.svg)](../LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-red.svg)](../LICENSE)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)
 
 **局域网文件/文本双向传输工具**
@@ -487,7 +487,7 @@ A: 在Web界面点击"历史"按钮，或在PC端查看历史记录面板。
 
 ## 许可证
 
-项目原创内容采用 [NC-MIT 1.1](../LICENSE) 许可，仅限非商业用途，商用须另购授权。第三方组件沿用各自许可。
+项目原创内容采用 [MITNC-1.0（No Claude）](../LICENSE) 许可。除 Anthropic 及第 2 条列明的其他排除方外，用户可按协议使用、修改和分发原创内容，包括用于商业目的。再分发时须保留版权及许可声明，并延续第 2 条的限制。第三方组件沿用各自许可。
 
 ---
 
